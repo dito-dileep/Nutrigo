@@ -2,7 +2,7 @@
 
 Local Flask + MySQL web app for user-first diet tracking.
 
-## Project Status (Current Position)
+## Project Status (Current Position):-
 
 - App now follows this flow: **register -> login -> choose plan -> track daily foods**.
 - Tracking is user-owned (not admin-operated).
@@ -15,7 +15,7 @@ Local Flask + MySQL web app for user-first diet tracking.
   - `meal_plan` joins goals using `meal_plan.goal = goal_template.goal_name`.
   - `food_items.calories` is auto-added on app start if missing.
 
-## Implemented Features
+## Implemented Features:-
 
 - User registration (`/register`) with username/password.
 - User login (`/login`) with account-based auth (`app_auth`).
@@ -50,7 +50,7 @@ Local Flask + MySQL web app for user-first diet tracking.
   - `mysql-connector-python`
   - `python-dotenv` (optional at runtime; app has fallback)
 
-## Folder Map
+## Folder Map:-
 
 - `app.py` - Flask routes and application logic
 - `db.py` - MySQL connection and query helpers
